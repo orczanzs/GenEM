@@ -6,9 +6,8 @@ In memoriam Orczán Csaba Sándor (1948-2026)
 Ez a program egy teljesen offline működő, magyar nyelvű genetikai
 elemző rendszer, amely MyHeritage RAW DNA fájlokból képes különböző
 genetikai hajlamokat és tulajdonságokat értelmezni.
-A GenEM projekt bátyám Orczán Csaba Sándor (1948-2026) emlékére készült,
-aki elsők között vont ki DNS-t egy nem teljesen megkövült őslénytani leletből.
 
+GenEM projekt AI‑asszisztált, Python‑alapú fejlesztési folyamatban, Copilot közreműködésével készül.
 
 A rendszer célja, hogy mindenki számára érthető módon mutassa be,
 milyen genetikai mintázatok befolyásolhatják a szervezet működését,
