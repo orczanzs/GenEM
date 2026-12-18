@@ -1,7 +1,7 @@
 # GenEM
 Genetic analysis toolkit – first working version
 # 📘 Genetic Predisposition Analysis Panel System – Three‑Level Knowledge Framework
-## 🇭🇺 genetikai Elemző Müszerfal aza GenEM
+## 🇭🇺 genetikai Elemző Modul aza GenEM
 ## 🇭🇺 Magyar leírás
 
 👉 [Kattints ide a magyar verzióhoz](GenEM/read/OlvassEl.md)
