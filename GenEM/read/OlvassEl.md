@@ -1,4 +1,5 @@
-# 📘 Genetikai  Ellemző Műszerfal  📘 GenEM
+# 📘 Genetikai  Ellemző Modul
+📘 GenEM
 # 📘 Genetikai Ellemző Panelrendszer – Háromszintű Tudásrendszer 
 In memoriam Orczán Csaba Sándor (1948-2026) 
 
